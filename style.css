@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif, bold;
+    background-color: dirty whitesmoke;
+    color: #333;
+}
+
+h2.section-title {
+    color: darkblue;
+    margin-bottom: 10px;
+}
+
+ul {
+    list-style-type: square;
+    margin-left: 20px;
+}
+
+a {
+    color: darkblue;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+button {
+    cursor: pointer;
+}
